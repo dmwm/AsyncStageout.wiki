@@ -9,3 +9,7 @@ I'll look into adding a photo taken by Marco. But here's in text:
 1. 4) Speed up transition from ASO to direct and back in times of troubles, use e.g. a file on CVMFS to change behavior of running jobs, rather then current way which only affects new tasks
 1. 5) Justas says Couch is wrong technology for documents which are modified
 1. 6) have a review and look into possible major changes
+
+blackboard picture: https://www.dropbox.com/s/bizlc2w1rzcmtml/20160204_124236.jpg?dl=0
+
+![https://www.dropbox.com/s/bizlc2w1rzcmtml/20160204_124236.jpg?dl=0](https://www.dropbox.com/s/bizlc2w1rzcmtml/20160204_124236.jpg?dl=0)
