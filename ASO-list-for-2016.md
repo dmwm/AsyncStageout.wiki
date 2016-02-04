@@ -20,5 +20,5 @@ Still need to review current git issues and add here important ones.
 
 
 
-blackboard picture:
+blackboard picture: https://www.dropbox.com/s/0xbuy5gviivualb/20160204_140302.jpg?dl=0
 ![blackboard picture](https://www.dropbox.com/s/0xbuy5gviivualb/20160204_140302.jpg?dl=0)
