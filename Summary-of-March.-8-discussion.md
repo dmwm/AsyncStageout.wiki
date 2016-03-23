@@ -1,7 +1,7 @@
 Marco, Justas, Diego, Stefano and Hassen discussed the possible CouchDB optimizations for the next ASO release after the overload of CouchDB last week:
 
-* Provisioning of machines (DiegoC. + StefanoB. will follow-up with the HTTP group)
-	* New machine for CouchDB (big VM or PM) and 1 VM for the ASO app. testbed
+* Provisioning of new machines (DiegoC. + StefanoB. will follow-up with the HTTP group)
+	* **New machine for CouchDB (big VM or PM)**, 1 small VM for ASO for the rotation and 1 small VM for the ASO app. in testbed
 	* The request for a new machine for couchDB has been done since a while (6 months or so). DiegoG. is waiting news from IT. Diego G.: By 18th of March we should have the machine or at least a clear timeline.   
 * Split the views into several couch apps (DiegoC.)
 * Clean-up old views (DiegoC.)
