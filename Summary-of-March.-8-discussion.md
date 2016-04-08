@@ -11,3 +11,5 @@ Marco, Justas, Diego, Stefano and Hassen discussed the possible CouchDB optimiza
 	* DiegoC and JustasB will follow-up further testing 
 * Fix the update API of WMCore to delete + put instead of post (HassenR.)
 * Implement a backup solution for the publication in case of couchDB failure (MarcoM.)
+
+Millestone: https://github.com/dmwm/AsyncStageout/milestones/ASO%20March%202016
