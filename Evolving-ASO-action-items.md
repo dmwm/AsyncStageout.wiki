@@ -1,4 +1,4 @@
-this page combines the previsous 3 written as summary of discussions at CERN:
+this page combines the other 3 written as summary of discussions at CERN:
 https://github.com/dmwm/AsyncStageout/wiki/ASO-list-for-2016
 https://github.com/dmwm/AsyncStageout/wiki/Summary-of-Feb.-4-discussion
 https://github.com/dmwm/AsyncStageout/wiki/Summary-of-March.-8-discussion
@@ -10,13 +10,13 @@ Differently from those, this page is expected to reflect a list of Action Items 
 
 # ACTION ITEMS
 1. Handle more then 100 users *Hassen?*
-    on hold. No work done yet. Work to do needs to be detailed.
+      on hold. No work done yet. Work to do needs to be detailed.
 1. enable users to kill xfers via Crab (i.e. crab kill also kills xfers) *?*
-    *what's the status?*
+      *what's the status?*
 1. finalize detailed plan for ASO rotation *Diego*
       Done. Rotate every month at the time cmsweb is updated
 1. optimize grouping of views *Diego*
-    in progress. ftc_cp view split in production on Apr 12. Any more coming ?
+      in progress. ftc_cp view split in production on Apr 12. Any more coming ?
 1. move to Erlang for everything *Diego*
      Erlang in test for ftc_cp view, will deploy in May. Anything more ?
 1. multiple FTS servers: server should be a property of the transfer, not of the ASO instance *Marco*
