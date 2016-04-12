@@ -10,44 +10,69 @@ Differently from those, this page is expected to reflect a list of Action Items 
 
 # ACTION ITEMS
 1. Handle more then 100 users *Hassen?*
+
       on hold. No work done yet. Work to do needs to be detailed.
 1. enable users to kill xfers via Crab (i.e. crab kill also kills xfers) *?*
+
       *what's the status?*
 1. finalize detailed plan for ASO rotation *Diego*
+
       Done. Rotate every month at the time cmsweb is updated
 1. optimize grouping of views *Diego*
+
       in progress. ftc_cp view split in production on Apr 12. Any more coming ?
 1. move to Erlang for everything *Diego*
+
      Erlang in test for ftc_cp view, will deploy in May. Anything more ?
 1. multiple FTS servers: server should be a property of the transfer, not of the ASO instance *Marco*
+
     *what's the status?*
 1. CRAB should be able to throttle load on slow channels by killing/holding/slowing DAGs *Marco*
+
     *what's the status?*
 1. session reuse *Diego*
+
     *what's the status?*
 1. more/better monitoring ? *Diego*
+
     *what's the status?* Are we happy with new Kibana page ?
 1. automatic/easytodo/forced merge jobs ? Avoid having to deal with ziliions of small files :-(
+
     *what's the status?* Shall we say we'll never do ?
 1. CRAB to check stageout OK even before resubmit (now only before submit) *Justas*
+
     *what's the status?*
 1. black list of banned stageout location from SSB, not configuration ? Is it needed once we have the two above ?
+
     *what's the status?* Is this worth to keep ? Could someone realistically maintain such a list ? How much are we suffering ?
 1. Define operational cost of running 4 instances of ASO (1 is marginal, Stefano says he'd feel better with 3 active and one draining at any time). So we start with 2 next week and see
+
+   Done. We converged on 3 instanced with http group.
 1. tell management of our troubles and ask for help (done by stefano after the meeting)
+
     Done. Let's cancel, ok ?
 1. That is a hand-made BigCouch, what's happened/happening to BigCouch in production ?
-    Big Couch is not option. Let's cancel, ok ?
-1. Speed up transition from ASO to direct and back in times of troubles, use e.g. a file on CVMFS to change behavior of running jobs, rather then current way which only affects new tasks *
+ 
+    Big Couch is not option for http group. We will rather go to Oracle.
+1. Speed up transition from ASO to direct and back in times of troubles, use e.g. a file on CVMFS to change behavior of running jobs, rather then current way which only affects new tasks *Marco, Justas*
+
+    *What's the status ?*
+
 1. have a review and look into possible major changes *all*
-    Made a plan to replace Couch with Oracle, which was accepted. Also Brian proposed a distributed ASO alternative which we are reviewing. Need to converge on final plan
+
+    We made a plan to replace Couch with Oracle, which was accepted. Also Brian proposed a distributed ASO 
+alternative which we are reviewing. Need to converge on final plan
 1. Provisioning of new machines (DiegoC. + StefanoB. will follow-up with the HTTP group)
+
     In progress. David Lange is helping. Ian Bird involved. But an uphill struggle.
 * Clean-up old views *DiegoC.*
+
     *what's the status?*
 * Fix the update API of WMCore to delete + put instead of post *HassenR.*
+
     *what's the status?*
 * Implement a backup solution for the publication in case of couchDB failure *MarcoM.*
+
     *what's the status?* Is this the "move publication to schedd" thread or something else ?
 
 
