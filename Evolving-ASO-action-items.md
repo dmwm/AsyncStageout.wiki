@@ -23,7 +23,8 @@ Differently from those, this page is expected to reflect a list of Action Items 
       in progress. ftc_cp view split in production on Apr 12. Any more coming ?
 1. move to Erlang for everything *Diego*
 
-     Erlang in test for ftc_cp view, will deploy in May. Anything more ?
+     Erlang in test for ftc_cp view, could deploy in May. Increasing the size of the db the erlang view is gradually becoming better than java. Testing on the asynctransfer1 clone from production on Diego C. private VM, the time required for a rebuild is 12 min (erlang) vs 20min (java)
+
 1. multiple FTS servers: server should be a property of the transfer, not of the ASO instance *Marco*
 
     *what's the status?*
@@ -67,7 +68,7 @@ alternative which we are reviewing. Need to converge on final plan
     In progress. David Lange is helping. Ian Bird involved. But an uphill struggle.
 * Clean-up old views *DiegoC.*
 
-    *what's the status?*
+    Ongoing, for May deploy. Need to cross check what needed/unused by crab server side
 * Fix the update API of WMCore to delete + put instead of post *HassenR.*
 
     *what's the status?*
