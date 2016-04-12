@@ -11,7 +11,8 @@ Differently from those, this page is expected to reflect a list of Action Items 
 # ACTION ITEMS
 1. Handle more then 100 users *Hassen?*
 
-      on hold. No work done yet. Work to do needs to be detailed.
+      on hold. No work done yet. Work to do needs to be detailed. Fixed and tested here: https://github.com/dmwm/AsyncStageout/issues/4426
+      
 1. enable users to kill xfers via Crab (i.e. crab kill also kills xfers) *?*
 
       *what's the status?*
