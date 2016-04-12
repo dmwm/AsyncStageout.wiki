@@ -11,39 +11,39 @@ Differently from those, this page is expected to reflect a list of Action Items 
 # ACTION ITEMS
 1. Handle more then 100 users *Hassen?*
 
-      on hold. No work done yet. Work to do needs to be detailed. Fixed and tested here: https://github.com/dmwm/AsyncStageout/issues/4426
+      Fixed and tested here: https://github.com/dmwm/AsyncStageout/issues/4426
       
-1. enable users to kill xfers via Crab (i.e. crab kill also kills xfers) *?*
+1. enable users to kill xfers via Crab (i.e. crab kill also kills xfers) *Diego*
 
-      *what's the status?*
+      Need a brand new ASO component. Postpone until it is clear that we go for Oracle.
 1. finalize detailed plan for ASO rotation *Diego*
 
-      Done. Rotate every month at the time cmsweb is updated
+      Done. Rotate every month at the time cmsweb is updated.
 1. optimize grouping of views *Diego*
 
-      in progress. ftc_cp view split in production on Apr 12. Any more coming ?
+      Done. ftc_cp view split in production on Apr 12. No reason yet to do more.
 1. move to Erlang for everything *Diego*
 
      Erlang in test for ftc_cp view, could deploy in May. Increasing the size of the db the erlang view is gradually becoming better than java. Testing on the asynctransfer1 clone from production on Diego C. private VM, the time required for a rebuild is 12 min (erlang) vs 20min (java)
 
-1. multiple FTS servers: server should be a property of the transfer, not of the ASO instance *Marco*
-
-    *what's the status?*
+1. multiple FTS servers: server should be a property of the transfer, not of the ASO instance *Justas*
+    
+     Postponed until we are well along on the migration to Oracle.
 1. CRAB should be able to throttle load on slow channels by killing/holding/slowing DAGs *Marco*
 
-    *what's the status?*
+     No way we can do this this year.
 1. session reuse *Diego*
 
-    *what's the status?*
-1. more/better monitoring ? *Diego*
+    There is a patch ready. Will go in production in May deployment. Will also require a change ftcp_all view.
+1. more/better monitoring ?
 
-    *what's the status?* Are we happy with new Kibana page ?
-1. automatic/easytodo/forced merge jobs ? Avoid having to deal with ziliions of small files :-(
+    Done. we are happy with new Kibana page. But we should add back Justas scripts which give detail of transfers to xfer time summarised per day.
+1. automatic/easytodo/forced merge jobs ? Avoid having to deal with zilions of small files :-(
 
-    *what's the status?* Shall we say we'll never do ?
+    Not in 2016.
 1. CRAB to check stageout OK even before resubmit (now only before submit) *Justas*
 
-    *what's the status?*
+    *what's the status?* 
 1. black list of banned stageout location from SSB, not configuration ? Is it needed once we have the two above ?
 
     *what's the status?* Is this worth to keep ? Could someone realistically maintain such a list ? How much are we suffering ?
