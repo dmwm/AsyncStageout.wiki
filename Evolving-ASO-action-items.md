@@ -58,7 +58,6 @@ alternative which we are reviewing. Need to converge on final plan.
 * **IP** Clean-up old views *DiegoC.*
 
     Ongoing, for May deploy. Need to cross check what needed/unused by crab server side
-
 ## ToDo
 
 1. **TD** CRAB to check stageout OK even before resubmit (now only before submit) *Justas*
@@ -70,14 +69,13 @@ alternative which we are reviewing. Need to converge on final plan.
 1. **TD** Speed up transition from ASO to direct and back in times of troubles, use e.g. a file on CVMFS to change behavior of running jobs, rather then current way which only affects new tasks *Marco, Justas*
 
     *What's the status ?*
-* **TD** Fix the update API of WMCore to delete + put instead of post *HassenR.*
+1. **TD** Fix the update API of WMCore to delete + put instead of post *HassenR.*
 
     *what's the status?*
 
-* **TD** review current PhEDEx based ASO monitor *Stefano and Diego*
+1. **TD** review current PhEDEx based ASO monitor *Stefano and Diego*
 
      understand its flow, FTS interaction, proxy usage etc, to be done Apr 20-22 when Stefano at CERN
-
 ## PostPoned
 
 1. **PP** enable users to kill xfers via Crab (i.e. crab kill also kills xfers) *Diego*
@@ -86,7 +84,6 @@ alternative which we are reviewing. Need to converge on final plan.
 1. **PP** multiple FTS servers: server should be a property of the transfer, not of the ASO instance *Justas*
     
      Postponed until we are well along on the migration to Oracle.
-
 ## Done
 
 1. **D** Handle more then 100 users *Hassen?*
