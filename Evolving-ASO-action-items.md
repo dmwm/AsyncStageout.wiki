@@ -22,6 +22,7 @@ Differently from those, this page is expected to reflect a list of Action Items 
 1. **U** Implement a backup solution for the publication in case of couchDB failure *MarcoM.*
 
     *what's the status?* Is this the "move publication to schedd" thread or something else ?
+    *MarcoM.: yes, this is it. It can be my next big development item if we agree this is important, and I think it is a good idea to involve Diego C. / Emilis on this. I can start next week that I am at CERN in case.
 ## InProgress, The urgency here refers to knowing what it is. Then we can assign to oe of the other categories
 
 1. **IP** move to Erlang for everything *Diego*
@@ -67,6 +68,7 @@ alternative which we are reviewing. Need to converge on final plan.
 
     *what's the status?* Is this worth to keep ? Could someone realistically maintain such a list ? How much are we suffering ?
 1. **TD** Speed up transition from ASO to direct and back in times of troubles, use e.g. a file on CVMFS to change behavior of running jobs, rather then current way which only affects new tasks *Marco, Justas*
+    * MarcoM: I think we should evaluate this again: IMHO if we had publication on the schedd what we could do is simply change the policy on the fly when couch is not available. In this case there would be no need to change the policy in cvmfs.
 
     *What's the status ?*
 1. **TD** Fix the update API of WMCore to delete + put instead of post *HassenR.*
