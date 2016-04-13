@@ -22,10 +22,6 @@ Differently from those, this page is expected to reflect a list of Action Items 
 
 ## InProgress
 
-1. "move publication to schedd". *Marco*
-
-    It can be Marco's next big development item if we agree this is important, and could be a good idea to involve Diego C. / Emilis on this. Emilis is anyhow starting to work on this for the crab status.
-
 1. **IP** move to Erlang for everything *Diego*
 
      Erlang in test for ftc_cp view, could deploy in May. Increasing the size of the db the erlang view is gradually becoming better than java. Testing on the asynctransfer1 clone from production on Diego C. private VM, the time required for a rebuild is 12 min (erlang) vs 20min (java)
@@ -61,6 +57,10 @@ alternative which we are reviewing. Need to converge on final plan.
 
     Ongoing, for May deploy. Need to cross check what needed/unused by crab server side
 ## ToDo
+
+1. **TD** move publication to schedd *Marco*
+
+    It can be Marco's next big development item if we agree this is important, and could be a good idea to involve Diego C. / Emilis on this. Emilis is anyhow starting to work on this for the crab status.
 
 1. **TD** CRAB to check stageout OK even before resubmit (now only before submit) *Justas*
 
