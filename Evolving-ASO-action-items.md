@@ -24,6 +24,7 @@ Differently from those, this page is expected to reflect a list of Action Items 
     *what's the status?* Is this the "move publication to schedd" thread or something else ?
 
     * MarcoM.: yes, this is it. It can be my next big development item if we agree this is important, and I think it is a good idea to involve Diego C. / Emilis on this. I can start next week that I am at CERN in case.
+
 ## InProgress, The urgency here refers to knowing what it is. Then we can assign to oe of the other categories
 
 1. **IP** move to Erlang for everything *Diego*
