@@ -19,13 +19,12 @@ Differently from those, this page is expected to reflect a list of Action Items 
 
 ## Urgent
 
-1. **U** Implement a backup solution for the publication in case of couchDB failure *MarcoM.*
 
-    *what's the status?* Is this the "move publication to schedd" thread or something else ?
+## InProgress
 
-    * MarcoM.: yes, this is it. It can be my next big development item if we agree this is important, and I think it is a good idea to involve Diego C. / Emilis on this. I can start next week that I am at CERN in case.
+1. "move publication to schedd". *Marco*
 
-## InProgress, The urgency here refers to knowing what it is. Then we can assign to oe of the other categories
+    It can be Marco's next big development item if we agree this is important, and could be a good idea to involve Diego C. / Emilis on this. Emilis is anyhow starting to work on this for the crab status.
 
 1. **IP** move to Erlang for everything *Diego*
 
