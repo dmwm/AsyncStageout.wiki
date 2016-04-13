@@ -67,6 +67,22 @@ Differently from those, this page is expected to reflect a list of Action Items 
 alternative which we are reviewing. Need to converge on final plan.
 
     A plan update emerged from the Apr 12 meeting:
+    More discussion is likely needed, but current understanding is:
+   - Justas has almost completed the work to fill Oracle from CRAB, so he will finish
+   - Switching from central ASO to distributed ASO is felt as a bigger change and possibly
+     more work than the current plan, in particular adding dependency on FTS in all schedd's
+   - We have agreed anyhow on the plan to add a task-monitor thread to the DAGMAN as per
+     Brian's suggestion, which will take care of task status update and publication.
+   - So ideally in ~June we have some experience with the additional thread and can
+     start playing with an Oracle based ASO. At least some component could be ported to
+     Oracle then, e.g. Diego could be able to do the File Transfer.
+     At that point we (or along this process) we will regroup and refocus and if we
+     decide to throw away the Oracle port, so be it.
+
+  Again.. that's my attempt at capturing people's opinion, not a consensus on a decision yet,
+  since to throw away work is never nice. But we may not be able to pick wisely w/o some
+  exploratory work.
+
 1. **IP** Provisioning of new machines (DiegoC. + StefanoB. will follow-up with the HTTP group)
 
     In progress. David Lange is helping. Ian Bird involved. But an uphill struggle.
@@ -80,4 +96,6 @@ alternative which we are reviewing. Need to converge on final plan.
 
     *what's the status?* Is this the "move publication to schedd" thread or something else ?
 
+* **TD** review current PhEDEx based ASO monitor *Stefano and Diego*
 
+     understand its flow, FTS interaction, proxy usage etc, to be done Apr 20-22 when Stefano at CERN
