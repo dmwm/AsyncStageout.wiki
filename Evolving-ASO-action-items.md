@@ -53,6 +53,7 @@ alternative which we are reviewing. Need to converge on final plan.
 1. **IP** Provisioning of new machines (DiegoC. + StefanoB. will follow-up with the HTTP group)
 
     In progress. David Lange is helping. Ian Bird involved. But an uphill struggle.
+    Status of negotiation with CERN IT tracked in https://cern.service-now.com/service-portal/view-request.do?n=RQF0557816
 * **IP** Clean-up old views *DiegoC.*
 
     Ongoing, for May deploy. Need to cross check what needed/unused by crab server side
