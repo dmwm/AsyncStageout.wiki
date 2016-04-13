@@ -22,7 +22,7 @@ Differently from those, this page is expected to reflect a list of Action Items 
 1. **U** Implement a backup solution for the publication in case of couchDB failure *MarcoM.*
 
     *what's the status?* Is this the "move publication to schedd" thread or something else ?
-## InProgress
+## InProgress, The urgency here refers to knowing what it is. Then we can assign to oe of the other categories
 
 1. **IP** move to Erlang for everything *Diego*
 
