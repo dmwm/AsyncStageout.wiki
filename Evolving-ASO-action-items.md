@@ -6,7 +6,9 @@ this page combines the other 3 written as summary of discussions at CERN:
 Differently from those, this page is expected to reflect a list of Action Items which evolves including their status. Since most of those action items can't be captured as GIT issues.
 
 **History**
+
 2016, April 12, created
+
 2016, April 13, updated with output of Apr 12 CrabDev meeting and reordered by status
 
 **LAST UPDATED ON APRIL 13, 2016**
