@@ -70,21 +70,10 @@ alternative which we are reviewing. Need to converge on final plan.
 
     Now tracked as: https://github.com/dmwm/CRABServer/issues/5198
     
+1. **IP** CRAB to check stageout OK even before resubmit (now only before submit) *Justas*
+
+    Now tracked in https://github.com/dmwm/CRABServer/issues/5132
 ## ToDo
-
-1. **TD** CRAB to check stageout OK even before resubmit (now only before submit) *Justas*
-
-    *what's the status?* 
-1. **TD** black list of banned stageout location from SSB, not configuration ? Is it needed once we have the two above ?
-
-    *what's the status?* Is this worth to keep ? Could someone realistically maintain such a list ? How much are we suffering ?
-
-    *What's the status ?*
-
-
-1. **TD** Fix the update API of WMCore to delete + put instead of post *HassenR.*
-
-    *what's the status?*
 
 1. **TD** review current PhEDEx based ASO monitor *Stefano and Diego*
 
@@ -130,3 +119,11 @@ alternative which we are reviewing. Need to converge on final plan.
  
     Big Couch is not option for http group. We will rather go to Oracle.
 
+
+1. **D** Fix the update API of WMCore to delete + put instead of post *HassenR.*
+
+    *On Aprile 19 CRAB meeting agreed to keep as it is since it is CounchDB related and will go away with move to Oracle
+
+1. **D** black list of banned stageout location from SSB, not configuration ? Is it needed once we have the two above ?
+     
+    * On Aprile 19 CRAB meeting agreed to keep the situation we have and try not to use it
