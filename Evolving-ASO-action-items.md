@@ -65,6 +65,10 @@ alternative which we are reviewing. Need to converge on final plan.
 1. **TD** move publication to schedd *Marco*
 
     Now tracked as: https://github.com/dmwm/CRABServer/issues/5197
+
+1. **TD** Speed up transition from ASO to direct and back in times of troubles
+
+    Now tracked as: https://github.com/dmwm/CRABServer/issues/5198
     
 ## ToDo
 
@@ -77,8 +81,6 @@ alternative which we are reviewing. Need to converge on final plan.
 
     *What's the status ?*
 
-1. **TD** Speed up transition from ASO to direct and back in times of troubles, use e.g. a file on CVMFS to change behavior of running jobs, rather then current way which only affects new tasks *Marco, Justas*
-    * MarcoM: I think we should evaluate this again: IMHO if we had publication on the schedd what we could do is simply change the policy on the fly when couch is not available. In this case there would be no need to change the policy in cvmfs.
 
 1. **TD** Fix the update API of WMCore to delete + put instead of post *HassenR.*
 
