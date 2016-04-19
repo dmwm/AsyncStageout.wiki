@@ -13,6 +13,8 @@ Differently from those, this page is expected to reflect a list of Action Items 
 
 2016, April 19, updated by Stefano in light of comments added by Marco
 
+2016, Aprile 19, further updated by Stefano after CrabDev meeting
+
 **LAST UPDATED ON APRIL 13, 2016**
 
 ***
