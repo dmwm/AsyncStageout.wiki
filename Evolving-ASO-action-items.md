@@ -11,6 +11,8 @@ Differently from those, this page is expected to reflect a list of Action Items 
 
 2016, April 13, updated with output of Apr 12 CrabDev meeting and reordered by status
 
+2016, April 19, updated by Stefano in light of comments added by Marco
+
 **LAST UPDATED ON APRIL 13, 2016**
 
 ***
@@ -59,11 +61,12 @@ alternative which we are reviewing. Need to converge on final plan.
 * **IP** Clean-up old views *DiegoC.*
 
     Ongoing, for May deploy. Need to cross check what needed/unused by crab server side
-## ToDo
 
 1. **TD** move publication to schedd *Marco*
 
-    It can be Marco's next big development item if we agree this is important, and could be a good idea to involve Diego C. / Emilis on this. Emilis is anyhow starting to work on this for the crab status.
+    Now tracked as: https://github.com/dmwm/CRABServer/issues/5197
+    
+## ToDo
 
 1. **TD** CRAB to check stageout OK even before resubmit (now only before submit) *Justas*
 
