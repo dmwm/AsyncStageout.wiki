@@ -62,11 +62,11 @@ alternative which we are reviewing. Need to converge on final plan.
 
     Ongoing, for May deploy. Need to cross check what needed/unused by crab server side
 
-1. **TD** move publication to schedd *Marco*
+1. **IP** move publication to schedd *Marco*
 
     Now tracked as: https://github.com/dmwm/CRABServer/issues/5197
 
-1. **TD** Speed up transition from ASO to direct and back in times of troubles
+1. **IP** Speed up transition from ASO to direct and back in times of troubles
 
     Now tracked as: https://github.com/dmwm/CRABServer/issues/5198
     
