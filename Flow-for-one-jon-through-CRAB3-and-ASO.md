@@ -1,4 +1,5 @@
 ```
+
 =======================================================
 
 # THE DAG NODE
@@ -75,7 +76,7 @@ def AsynchTransfer:
     if DocumentStatus == NEW:
         DocumentStatus = AQUIRED
         FileList += File in this document
-    if len(FileList) > sme limit (or time passed ?) :
+    if len(FileList) > some limit (or time passed ?) :
         submit (FTS transfer request)
         Add Json to FTSMonitor dropbox/Input
         reset (FileList)
@@ -85,10 +86,13 @@ def FTSMonitor:
   while True:
     for json in dropbox/Input:
         check FTS status
+        if TimeOut (6 hour):
+            mark as completed:
+            status = FAILED
+            reason = file_timeout
         if completed :
             write status in dropbox/Output
             remove json from dropbox/Input # ??
-        # anything about timeout ?
 
 def Reporter:
  while True:
@@ -118,6 +122,9 @@ def DBSPublisher:
 ===========================================================================
 
 # FTS
-# does it do retries ?
+# seems it does no retry. So pretty simple. Nothing to say
+
+
 
 ```
+
