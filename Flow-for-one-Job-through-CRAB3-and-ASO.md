@@ -37,36 +37,26 @@ def PostJob():
         Retry()
 
 
-
 def ProcessStageOut():
     if JobWrapperOnWorkerNodeFailedToPutDocInCouchDB:
         try:
             PutDocumentInCounchDB (status=NEW) #nretry configured in ASO
         except:
-            exit(4) #4 means we retry the postjob in 30 minutes, hence we retry to put the document in couch
+            exit(4) #4 means we retry the PJ in 30 minutes, i.e. retry to put the document in couch
 
     while DocumentStatusInCouchDB == NEW or AQUIRED:
-        #Sleep and PollCouch
-        pass
-
+        pass    #Sleep and PollCouch
     if DocumentStatusInCouchDB == DONE:
-        ExitCode = 0
-        return OK
-
+        exit(0) # will end DAG node
     if DocumentStatusInCouchDB == FAILED:
-        if FailReason == TimeOut:
-            #Nothing special is done. It's a simple recoverable error
-            pass
         Retry()
-
 
 def Retry():
     RetryCount += 1
     if RetryCount < 3:
-        ExitCode = 1 # will make DAG retry the node
+        exit(1) # will make DAG retry the node
     else:
-        ExitCode = 0 # will end DAG node
-    ExitFromPostJob
+        exit(0) # will end DAG node
 
 ==============================================================
 
