@@ -73,12 +73,14 @@ def Retry():
 
 def AsynchTransfer:
   while True:
-    Poll CouchDB
+    Poll CouchDB every 5 min
     if DocumentStatus == NEW or RETRY:
         DocumentStatus = AQUIRED
         FileList += File in this document
-    if len(FileList) > some limit (or time passed ?) :
+    if len(FileList) < file_limit_per_job:
         submit (FTS transfer request)
+    else: 
+        split in multiple fts job 
         Add Json to FTSMonitor dropbox/Input
         reset (FileList)
 
@@ -94,7 +96,7 @@ def FTSMonitor:
             reason = file_timeout
         if completed :
             write status and reason in dropbox/Output
-            remove json from dropbox/Input # ??
+            remove json from dropbox/Input # done by cleanup script on crontab
 
 def Reporter:
  while True:
@@ -106,7 +108,7 @@ def Reporter:
             DocumentStatus in CouchDB = RETRY
           else
             DocumentStatus in CouchDB = FAILED
-        remove json from dropbox/Output # ??
+        remove json from dropbox/Output 
 
 def RetryManager:
   while True:
