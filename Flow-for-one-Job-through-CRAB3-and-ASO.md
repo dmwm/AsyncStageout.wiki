@@ -28,7 +28,7 @@ def PostJob():
         #we want the publication to start only when the job is finished successfully
         if ProcessStageOut() == OK:
             try:
-                UploadMetaDataInOracle (ntry = 3 ?)
+                UploadMetaDataInOracle ()
             except:
                 Retry() #run a new job somewhere else up to 2 times
         else:
@@ -54,9 +54,12 @@ def ProcessStageOut():
 def Retry():
     RetryCount += 1
     if RetryCount < 3:
-        exit(1) # will make DAG retry the node
+        if error is recoverable:
+          exit(1) # will make DAG retry the node
+        else:
+          exit(2) # will end DAG node as Failed
     else:
-        exit(0) # will end DAG node
+        exit(2) # will end DAG node as Failed
 
 ==============================================================
 
