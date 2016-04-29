@@ -1,6 +1,6 @@
-```
+```python
 
-=======================================================
+#=======================================================
 
 # THE DAG NODE
 
@@ -12,40 +12,51 @@ def TheDAG_Node() :
   Execute (PostJob)
 
   if PostJobExitCode == 1:
-      Go Back To The Beginning # (is there max try# ?) 
+      #Go Back To The Beginning. Max retry is 3
+      pass #for syntax highlighting
+  elif PostJobExitCode == 4:
+      #DEFER the postjob, i.e.: re-execute it in 30 minutes
+      pass
   else:
-      Terminate
+      Terminate()
 
 def PostJob():
 
     if HTCondorJob == OK:
         ProcessStageOut()
+        #putting the filemetadata in oracle is the very last thing since
+        #we want the publication to start only when the job is finished successfully
+        if ProcessStageOut() == OK:
+            try:
+                UploadMetaDataInOracle (ntry = 3 ?)
+            except:
+                Retry() #run a new job somewhere else up to 2 times
+        else:
+            Retry()
     else:
         Retry()
+
+
 
 def ProcessStageOut():
     if JobWrapperOnWorkerNodeFailedToPutDocInCouchDB:
         try:
-            PutDocumentInCounchDB (status=NEW. ntry=3?)
+            PutDocumentInCounchDB (status=NEW) #nretry configured in ASO
         except:
-            pass # ?? what does it do if can't write to Couch ?
-
-    try:
-        UploadMetaDataInOracle (ntry = 3 ?)
-    except:
-        pass # ??? what does it do if can't write to Oracle ?
-        fail # ??? 
+            exit(4) #4 means we retry the postjob in 30 minutes, hence we retry to put the document in couch
 
     while DocumentStatusInCouchDB == NEW or AQUIRED:
-        Sleep and PollCouch
+        #Sleep and PollCouch
+        pass
 
     if DocumentStatusInCouchDB == DONE:
         ExitCode = 0
-        ExitFromPostJob
+        return OK
 
     if DocumentStatusInCouchDB == FAILED:
         if FailReason == TimeOut:
-            Possibly Do Something Special
+            #Nothing special is done. It's a simple recoverable error
+            pass
         Retry()
 
 
