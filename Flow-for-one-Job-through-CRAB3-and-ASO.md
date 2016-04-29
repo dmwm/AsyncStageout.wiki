@@ -114,7 +114,7 @@ def RetryManager:
   while True:
     poll CouchDB
     if DocumentStatus == RETRY:
-        sleep (2h) # cooloff
+        sleep (2 hour) # cooloff
         DocumentStatus = NEW
 
 def DBSPublisher:
@@ -122,7 +122,7 @@ def DBSPublisher:
     poll CounchDB
     if DocumentStatus == DONE and publish=1 and not Published:
         FileList += File in this document
-    if len(FileList) > some limit (or 6hours since last publication) :
+    if len(FileList) > some limit (or 6 hours since last publication) :
         publish in DBS
         for file in FileList: Publish flag in CouchDB  = True
         reset (FileList)
