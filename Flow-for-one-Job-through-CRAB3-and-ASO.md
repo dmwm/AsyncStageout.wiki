@@ -73,7 +73,7 @@ def Retry():
 def AsynchTransfer:
   while True:
     Poll CouchDB
-    if DocumentStatus == NEW:
+    if DocumentStatus == NEW or RETRY:
         DocumentStatus = AQUIRED
         FileList += File in this document
     if len(FileList) > some limit (or time passed ?) :
@@ -85,28 +85,34 @@ def AsynchTransfer:
 def FTSMonitor:
   while True:
     for json in dropbox/Input:
-        check FTS status
+        if FTS_status not QUEUED:
+            completed = True
         if TimeOut (6 hour):
-            mark as completed:
+            completed = True
             status = FAILED
             reason = file_timeout
         if completed :
-            write status in dropbox/Output
+            write status and reason in dropbox/Output
             remove json from dropbox/Input # ??
 
 def Reporter:
  while True:
     for json in dropbox/Ouput:
-        DocumentStatus in CouchDB = DONE or FAILED
+        if status == DONE:
+          DocumentStatus in CouchDB = DONE
+        if status == FAIL:
+          if error is recoverable:  # TimeOut is not recoverable
+            DocumentStatus in CouchDB = RETRY
+          else
+            DocumentStatus in CouchDB = FAILED
         remove json from dropbox/Output # ??
 
 def RetryManager:
   while True:
     poll CouchDB
-    if DocumentStatus == FAILED:
+    if DocumentStatus == RETRY:
+        sleep (2h) # cooloff
         DocumentStatus = NEW
-        # that is what I get from stage diagram, but.. ??? What does this really do ?
-        # code in GIT has not been touched since 2014... bad sign ?
 
 def DBSPublisher:
   while True:
