@@ -24,11 +24,11 @@ def TheDAG_Node() :
 
 def PostJob():
 
-    if HTCondorJob == OK:
+    if HTCondorJob is OK:
         ProcessStageOut()
         #putting the filemetadata in oracle is the very last thing since
         #we want the publication to start only when the job is finished successfully
-        if ProcessStageOut() == OK:
+        if ProcessStageOut() is OK:
             try:
                 UploadMetaDataInOracle ()
             except:
@@ -47,7 +47,7 @@ def ProcessStageOut():
             exit(4) #4 means we retry the PJ in 30 minutes, i.e. retry to put the document in couch
 
     while DocumentStatusInCouchDB == NEW or AQUIRED:
-        pass    #Sleep and PollCouch
+        pass    # Sleep and Poll Couch
     if DocumentStatusInCouchDB == DONE:
         exit(0) # will end DAG node
     if DocumentStatusInCouchDB == FAILED:
@@ -94,14 +94,14 @@ def FTSMonitor:
   while True:
     for json in dropbox/Input:
         if FTS_status not QUEUED:
-            completed = True
-        if TimeOut (6 hour):
+            completed = True  # includes xfers which timedour in FTS
+        if TimeOut (6 hour):  # This is internal ASO timeout.
             completed = True
             status = FAILED
             reason = file_timeout
         if completed :
             write status and reason in dropbox/Output
-            remove json from dropbox/Input # done by cleanup script on crontab
+            remove json from dropbox/Input # done by cleanup script via crontab
 
 def Reporter:
  while True:
@@ -109,7 +109,7 @@ def Reporter:
         if status == DONE:
           DocumentStatus in CouchDB = DONE
         if status == FAIL:
-          if error is recoverable:  # TimeOut is not recoverable
+          if error is recoverable:  # N.B. TimeOut is not recoverable
             DocumentStatus in CouchDB = RETRY
           else
             DocumentStatus in CouchDB = FAILED
@@ -136,7 +136,7 @@ def DBSPublisher:
 ===========================================================================
 
 # FTS
-# seems it does no retry. So pretty simple. Nothing to say
+# Currently we do no enable retries. So pretty simple. Nothing to say
 
 
 
