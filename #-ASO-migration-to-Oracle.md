@@ -18,6 +18,6 @@ ASO v1.0.7 with all eventual fixes discovered during tests. Ready to be deployed
 Gradually switch part of the incoming tasks in production to Oracle and monitor ASO behaviour.
 
 
-Next year
+## Next year
 A wmfactory/localcouch independent version has already been developed (full fts python binding, 3 components multithreaded Submitter, Monitor, Publisher). Functional tests will start soon, after that we can decide what to do with that.
  Let’s say on crab dev meeting on 5 Dec I will be able to present in detail pros, cons and new features.
