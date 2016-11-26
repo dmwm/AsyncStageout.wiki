@@ -3,7 +3,7 @@
 
 ## 23 Nov 
 ASO v1.0.7.pre1 deployed on testbed. This is the hybrid version, still based on wmfactory/local couch for processes management, but with isOracle flag it is able run on Oracle. 
-vocms0105 is the new vm that will host in production the aso/oracle instance.
+vocms0105 is the new vm that will host in production the aso/oracle instance. **DONE**
 
 
 ## 23 Nov - 5 Dec
