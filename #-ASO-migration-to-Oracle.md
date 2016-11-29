@@ -7,7 +7,7 @@ vocms0105 is the new vm that will host in production the aso/oracle instance. **
 
 
 ## 23 Nov - 5 Dec
-Test ASO on testbed both with isOracle flag on and off (‘on’ version on vocms030, ‘off’ version on vocms0105) using real tasks. Publication special cases and similar have not been tested completely on previous functional tests
+Test ASO on testbed both with isOracle flag on and off (‘on’ version on vocms030, ‘off’ version on vocms0105) using real tasks. Publication special cases and similar have not been tested completely on previous functional tests **DONE: tests ongoing**
 
 
 ## 2 - 5 Dec
