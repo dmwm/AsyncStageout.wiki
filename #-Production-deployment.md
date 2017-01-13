@@ -1,11 +1,11 @@
 Here the schema of the current deployment:
 
 # vocms0108
-- /data/srv/asyncstageout/current   -> binded to couchdb2/asodb2 (draining)
+- /data/srv/asyncstageout/current   -> binded to couchdb2/asodb1 (draining)
 - /data/srv/asyncstageout2/current  -> binded to couchdb2/asodb3 (active)
 
 # vocms031
-- /data/srv/asyncstageout/current   -> binded to couchdb2/asodb1 (draining)
+- /data/srv/asyncstageout/current   -> binded to couchdb2/asodb2 (draining)
 - /data/srv/asyncstageout2/current  -> binded to couchdb2/asodb4 (active)
 
 config files can be found in ./config/asyncstageout/config.py , just increment all the fields of AsyncTransfer with poll interval to decrease the dns pressure. Ther restart AsyncTransfer component as described: https://twiki.cern.ch/twiki/bin/view/CMSPublic/AsoDeployment#Start_stop_a_single_AsyncStageOu
