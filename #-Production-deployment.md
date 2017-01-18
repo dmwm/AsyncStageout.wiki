@@ -1,8 +1,8 @@
 Here the schema of the current deployment:
 
 # vocms0108
-- /data/srv/asyncstageout/current   -> binded to couchdb2/asodb1 (draining)
-- /data/srv/asyncstageout2/current  -> binded to couchdb2/asodb3 (active)
+- /data/srv/asyncstageout/current   -> binded to couchdb2/asodb1 (active)
+- /data/srv/asyncstageout2/current  -> binded to couchdb2/asodb3 (draining)
 
 # vocms031
 - /data/srv/asyncstageout/current   -> binded to couchdb2/asodb2 (active)
