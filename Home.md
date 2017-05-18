@@ -1,7 +1,8 @@
 
 # CRAB-ASO interactions and workflow
 
-![](http://imageshack.com/a/img921/8067/RedpTq.png)
-[Figure link](https://docs.google.com/drawings/d/1ljZNtJviYQ92Ftric8kxmBheq87zAkMFSbrZn9vTMNs/edit?usp=sharing)
+<img src="https://docs.google.com/drawings/d/1ljZNtJviYQ92Ftric8kxmBheq87zAkMFSbrZn9vTMNs/pub?w=1394&amp;h=700">
 
-[Kibana Monitor link](https://meter.cern.ch/public/_plugin/kibana/#/dashboard/temp/CMS::ASOMetrics)
+
+[GRAFANA MONITOR](https://monit-grafana.cern.ch/dashboard/db/_project-cmsops-asometrics?refresh=5m&orgId=10)
+
